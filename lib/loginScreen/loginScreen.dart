@@ -27,7 +27,7 @@ class LoginScreen extends StatelessWidget {
               prefixIcon: Icon(Icons.email),
               suffixIcon: Icon(Icons.remove_red_eye),
               border: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(20),
+                borderRadius: BorderRadius.circular(22),
                 borderSide: BorderSide(color: Colors.red),
               ),
 
